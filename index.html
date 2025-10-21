@@ -1,0 +1,35 @@
+{\rtf1\ansi\ansicpg1252\cocoartf2639
+\cocoatextscaling0\cocoaplatform0{\fonttbl\f0\fswiss\fcharset0 Helvetica;}
+{\colortbl;\red255\green255\blue255;}
+{\*\expandedcolortbl;;}
+\paperw11900\paperh16840\margl1440\margr1440\vieww11520\viewh8400\viewkind0
+\pard\tx566\tx1133\tx1700\tx2267\tx2834\tx3401\tx3968\tx4535\tx5102\tx5669\tx6236\tx6803\pardirnatural\partightenfactor0
+
+\f0\fs24 \cf0 <!doctype html>\
+<html>\
+<head>\
+  <meta charset="utf-8">\
+  <title>Redirection al\'e9atoire - Questionnaire</title>\
+  <script>\
+    // Tes liens Google Forms\
+    const targets = [\
+      "https://forms.gle/nPynwJtUG3Va3zoo8",\
+      "https://forms.gle/HdwpAY5fXV2f5Wb8A",\
+      "https://forms.gle/vNJNRmGd5nd63yvz9",\
+      "https://forms.gle/cApUGBGxbBTRmU6q9"\
+    ];\
+    // Choix al\'e9atoire\
+    const chosen = targets[Math.floor(Math.random() * targets.length)];\
+    // Redirection imm\'e9diate\
+    window.location.replace(chosen);\
+  </script>\
+</head>\
+<body>\
+  <p>Redirection en cours\'85</p>\
+  <p>Si rien ne se passe, <a id="manual" href="#">clique ici</a>.</p>\
+  <script>\
+    document.getElementById('manual').href = chosen;\
+  </script>\
+</body>\
+</html>\
+}
